@@ -181,4 +181,3 @@ OpenAPI auto-docs at `http://localhost:8000/docs`
 
 Proprietary — Afrotel Group internal use.
 
-**بدماغه مش بدراعه** — work with your mind, not just your hands.
